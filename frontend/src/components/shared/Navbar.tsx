@@ -11,6 +11,7 @@ const navLinks = [
   { href: "/", label: "Home" },
   { href: "/schemes", label: "Schemes" },
   { href: "/dashboard", label: "Dashboard" },
+  { href: "/sms", label: "SMS Demo" },
 ];
 
 export default function Navbar() {
